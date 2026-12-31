@@ -47,7 +47,7 @@ class TubeView extends StatefulWidget {
   State<TubeView> createState() => _TubeViewState();
 }
 
-class _TubeViewState extends State<TubeView> with SingleTickerProviderStateMixin {
+class _TubeViewState extends State<TubeView> with TickerProviderStateMixin {
   late final AnimationController _liquidAnimation;
   late final AnimationController _shakeAnimation;
   late List<int> _previousColors;
